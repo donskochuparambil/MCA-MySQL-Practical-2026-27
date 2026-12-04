@@ -1,4 +1,3 @@
-
 # Day 01 - MySQL Basics
 
 ## Topics Covered
